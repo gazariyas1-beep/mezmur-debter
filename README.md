@@ -9,7 +9,8 @@
 1. Create an empty repo on GitHub, then in this folder run:
    git init && git add . && git commit -m "first version" && git branch -M main
    git remote add origin https://github.com/YOUR-NAME/YOUR-REPO.git && git push -u origin main
-2. Netlify: Add new site > Import an existing project > GitHub > pick the repo. Leave build command and publish folder empty > Deploy.
+2. Cloudflare: Workers & Pages > Create > Pages > Connect to Git > pick the repo. Production branch `main`, framework preset None, leave build command empty, build output directory `/` > Save and Deploy.
+   Every push to `main` then redeploys the site by itself.
 3. GitHub: Actions tab > "Update videos" > Run workflow (do this once now; it fills in every title).
 
 After that, new uploads appear on the site by themselves within about an hour.
